@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Vidhya 👋
 
-<!--
-**Vidhya0606/Vidhya0606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Content Systems Strategist** exploring how AI can help content teams work smarter.
 
-Here are some ideas to get you started:
+After working extensively in content strategy, website management, SEO, and digital marketing, I'm now building AI-powered applications and documenting what I learn along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Building
+
+- AI-powered content workflows
+- Agentic AI applications
+- Practical automation tools for content operations
+
+## 🚀 Featured Project
+
+### AI Research Agent
+My capstone project for Kaggle's Google Agentic AI course.
+
+The application researches any topic, synthesizes information, and generates structured reports using modern AI workflows.
+
+➡️ Check out the repository below.
+
+## ✍️ Writing
+
+I publish about AI, content systems, and practical workflows on Substack.
+
+## 🌐 Find Me
+
+- 💼 Portfolio: https://vidhyasworkportfolio.netlify.app
+- 📝 Substack: https://vidhyaandthebots.substack.com
+- 💼 LinkedIn: https://www.linkedin.com/in/vidhyapadmanabhan
+
+---
+
+*"Building practical AI tools for content teams."*
