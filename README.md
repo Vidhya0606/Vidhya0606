@@ -12,7 +12,7 @@ After working extensively in content strategy, website management, SEO, and digi
 
 ## 🚀 Featured Project
 
-### AI Research Agent
+### Autonomous Research and Content Agent
 My capstone project for Kaggle's Google Agentic AI course.
 
 The application researches any topic, synthesizes information, and generates structured reports using modern AI workflows.
